@@ -82,9 +82,9 @@
                 </button>
                 <ul class="govuk-service-navigation__list" id="navigation">
                     <li class="govuk-service-navigation__item">
-                        <a class="govuk-service-navigation__link" href="/features/new-service-headers-footers/v1/front-office/applications.html"
-                        ">
-                            <strong class="govuk-service-navigation__active-fallback">All applications</strong>
+                        <a class="govuk-service-navigation__link"
+                            href="/features/new-service-headers-footers/v1/front-office/applications.html" ">
+                            <strong class=" govuk-service-navigation__active-fallback">All applications</strong>
                         </a>
                     </li>
                     <li class="govuk-service-navigation__item govuk-service-navigation__item--active">
@@ -106,94 +106,112 @@
 {% block beforeContent %}
 
 {% include "components/phase-banner/beta" %}
-  <style>
+<style>
     .cd-cards-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 24px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 24px;
     }
 
     .cd-card-divider {
-      border: 0;
-      border-top: 1px solid #b1b4b6;
-      margin: 0 0 16px 0;
+        border: 0;
+        border-top: 1px solid #b1b4b6;
+        margin: 0 0 16px 0;
     }
 
     .cd-card-heading {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 4px;
     }
 
     .cd-card-chevron {
-      margin-left: 8px;
-      display: inline-flex;
-      align-items: center;
+        margin-left: 8px;
+        display: inline-flex;
+        align-items: center;
     }
 
     .cd-card-chevron svg {
-      display: block;
+        display: block;
     }
-  </style>
+</style>
 
-  <div class="full-bleed cd-banner">
+<div class="full-bleed cd-banner">
     <div class="govuk-width-container">
-      <h1 class="govuk-heading-xl govuk-!-margin-bottom-2">Detailed information</h1>
-      <p class="govuk-body">
-        Find further legislation and guidance resources. Information on this page may be useful for those applying to use the service and the general public.
-      </p>
+        <h1 class="govuk-heading-xl govuk-!-margin-bottom-2">Detailed information</h1>
+        <p class="govuk-body">
+            Find further legislation and guidance resources. Information on this page may be useful for those applying
+            to use the service and the general public.
+        </p>
     </div>
-  </div>
+</div>
 {% endblock %}
 
 {% block content %}
 
 <div class="cd-cards-grid">
-  <div>
-    <hr class="cd-card-divider">
-    <div class="pins-chevron-card">
-      <div class="pins-chevron-card__wrapper">
-        <h3 class="pins-chevron-card__heading govuk-heading-s cd-card-heading">
-          <a class="govuk-link pins-chevron-card__link" href="https://www.gov.uk/government/publications/crown-development-applications-procedural-guide">Procedural guidance</a>
-          <span aria-hidden="true" class="cd-card-chevron">
-            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 4l8 8-8 8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </h3>
-        <p class="govuk-body pins-chevron-card__description">The roles and responsibilities of each party in the non-urgent Crown development process.</p>
-      </div>
+    <div>
+        <hr class="cd-card-divider">
+        <div class="pins-chevron-card">
+            <div class="pins-chevron-card__wrapper">
+                <h3 class="pins-chevron-card__heading govuk-heading-s cd-card-heading">
+                    <a class="govuk-link pins-chevron-card__link"
+                        href="https://www.gov.uk/government/publications/crown-development-applications-procedural-guide">Procedural
+                        guidance</a>
+                    <span aria-hidden="true" class="cd-card-chevron">
+                        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 4l8 8-8 8" stroke="currentColor" stroke-width="2" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                </h3>
+                <p class="govuk-body pins-chevron-card__description">The roles and responsibilities of each party in the
+                    non-urgent Crown development process.</p>
+            </div>
+        </div>
     </div>
-  </div>
 
-  <div>
-    <hr class="cd-card-divider">
-    <div class="pins-chevron-card">
-      <div class="pins-chevron-card__wrapper">
-        <h3 class="pins-chevron-card__heading govuk-heading-s cd-card-heading">
-          <a class="govuk-link pins-chevron-card__link" href="https://www.gov.uk/government/publications/planning-application-forms-templates-for-local-planning-authorities">Application documents</a>
-          <span aria-hidden="true" class="cd-card-chevron">
-            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 4l8 8-8 8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </h3>
-        <p class="govuk-body pins-chevron-card__description">Resources for submitting a Crown development application.</p>
-      </div>
+    <div>
+        <hr class="cd-card-divider">
+        <div class="pins-chevron-card">
+            <div class="pins-chevron-card__wrapper">
+                <h3 class="pins-chevron-card__heading govuk-heading-s cd-card-heading">
+                    <a class="govuk-link pins-chevron-card__link"
+                        href="https://www.gov.uk/government/publications/planning-application-forms-templates-for-local-planning-authorities">Application
+                        documents</a>
+                    <span aria-hidden="true" class="cd-card-chevron">
+                        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 4l8 8-8 8" stroke="currentColor" stroke-width="2" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                </h3>
+                <p class="govuk-body pins-chevron-card__description">Resources for submitting a Crown development
+                    application.</p>
+            </div>
+        </div>
     </div>
-  </div>
 
-  <div>
-    <hr class="cd-card-divider">
-    <div class="pins-chevron-card">
-      <div class="pins-chevron-card__wrapper">
-        <h3 class="pins-chevron-card__heading govuk-heading-s cd-card-heading">
-          <a class="govuk-link pins-chevron-card__link" href="https://www.legislation.gov.uk/uksi/2025/409/contents/made">Legislation information</a>
-          <span aria-hidden="true" class="cd-card-chevron">
-            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 4l8 8-8 8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </h3>
-        <p class="govuk-body pins-chevron-card__description">View The Town and Country Planning Order 2025 to understand our legal duties.</p>
-      </div>
+    <div>
+        <hr class="cd-card-divider">
+        <div class="pins-chevron-card">
+            <div class="pins-chevron-card__wrapper">
+                <h3 class="pins-chevron-card__heading govuk-heading-s cd-card-heading">
+                    <a class="govuk-link pins-chevron-card__link"
+                        href="https://www.legislation.gov.uk/uksi/2025/409/contents/made">Legislation information</a>
+                    <span aria-hidden="true" class="cd-card-chevron">
+                        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 4l8 8-8 8" stroke="currentColor" stroke-width="2" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                </h3>
+                <p class="govuk-body pins-chevron-card__description">View The Town and Country Planning Order 2025 to
+                    understand our legal duties.</p>
+            </div>
+        </div>
     </div>
-  </div>
 </div>
 
 {% endblock %}
@@ -205,10 +223,7 @@
     .govuk-footer {
         border-top: #11A19A 10px solid;
         color: #485156;
-    }
-
-    .govuk-template--rebranded .govuk-footer {
-        background: #F3F2F1;
+        background: #f3f3f3 !important;
     }
 </style>
 
@@ -219,27 +234,32 @@
                 <h2 class="govuk-visually-hidden">Support links</h2>
                 <ul class="govuk-footer__inline-list">
                     <li class="govuk-footer__inline-list-item">
-                        <a class="govuk-footer__link" href="/features/new-service-headers-footers/v1/front-office/terms-and-conditions.html">
+                        <a class="govuk-footer__link"
+                            href="/features/new-service-headers-footers/v1/front-office/terms-and-conditions.html">
                             Terms and conditions
                         </a>
                     </li>
                     <li class="govuk-footer__inline-list-item">
-                        <a class="govuk-footer__link" href="/features/new-service-headers-footers/v1/front-office/accessibility-statement.html">
+                        <a class="govuk-footer__link"
+                            href="/features/new-service-headers-footers/v1/front-office/accessibility-statement.html">
                             Accessibility statement
                         </a>
                     </li>
                     <li class="govuk-footer__inline-list-item">
-                        <a class="govuk-footer__link" href="https://www.gov.uk/government/publications/planning-inspectorate-privacy-notices/customer-privacy-notice">
+                        <a class="govuk-footer__link"
+                            href="https://www.gov.uk/government/publications/planning-inspectorate-privacy-notices/customer-privacy-notice">
                             Privacy
                         </a>
                     </li>
                     <li class="govuk-footer__inline-list-item">
-                        <a class="govuk-footer__link" href="/features/new-service-headers-footers/v1/front-office/cookies.html">
+                        <a class="govuk-footer__link"
+                            href="/features/new-service-headers-footers/v1/front-office/cookies.html">
                             Cookies
                         </a>
                     </li>
                     <li class="govuk-footer__inline-list-item">
-                        <a class="govuk-footer__link" href="/features/new-service-headers-footers/v1/front-office/contact.html">
+                        <a class="govuk-footer__link"
+                            href="/features/new-service-headers-footers/v1/front-office/contact.html">
                             Contact
                         </a>
                     </li>
