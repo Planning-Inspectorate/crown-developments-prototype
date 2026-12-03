@@ -1,8 +1,3 @@
 {
-  "serviceName": "Crown Developments prototype",
-  "plugins": {
-  "govuk-frontend": {
-    "rebrand": true
-  }
-}
+  "serviceName": "Find a Crown development prototype"
 }
